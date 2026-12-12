@@ -24,3 +24,13 @@ Include:
 - Use HTTPS in production
 - Validate user inputs
 - Run `npm audit` regularly
+
+## Hardening in place
+
+- Content Security Policy and referrer policy injected into the production build (`vite.config.js`).
+- CI runs with read-only token permissions; third-party actions are pinned to commit SHAs.
+- `npm audit --audit-level=high` blocks the build on known high/critical advisories.
+- Dependabot watches npm packages and GitHub Actions weekly.
+- The contact form uses a honeypot, input length limits and EmailJS rate limiting.
+  The EmailJS public key is meant to be public; restrict allowed origins to
+  `https://carlos-ojeda.github.io` in the EmailJS dashboard.
