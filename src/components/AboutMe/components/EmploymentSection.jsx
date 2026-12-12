@@ -1,6 +1,6 @@
 import React, { useMemo, useCallback, useState } from 'react';
 import ChatBubble from './ChatBubble';
-import { DataCarousel } from '../../shared';
+import { DataCarousel, CompanyLogo } from '../../shared';
 import { useTranslations } from '../../../hooks/useTranslations';
 import { getEmploymentData } from '../../../data/employmentData';
 import { DESIGN_SYSTEM } from '../../../config/designSystem';
@@ -28,9 +28,7 @@ const EmploymentSection = () => {
             <div className="employment-card">
                 <div className="employment-header-row">
                     <div className="company-header-mobile">
-                        <div className="company-logo" style={{ width: 56, height: 56, background: '#f0f0f0', borderRadius: 8 }}>
-                            {job.logo && <img src={job.logo} alt={job.company} style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: 8 }} />}
-                        </div>
+                        <CompanyLogo src={job.logo} name={job.company} />
                         <div className="company-info">
                             <h3 className="company-title">{job.company}</h3>
                             <span className="date-text">{job.date}</span>

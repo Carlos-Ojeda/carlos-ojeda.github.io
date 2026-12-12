@@ -1,26 +1,29 @@
-import React, { useCallback, useMemo } from 'react';
-import Particles from 'react-tsparticles';
-import { loadSlim } from 'tsparticles-slim';
+import React, { useEffect, useMemo, useState } from 'react';
+import Particles, { initParticlesEngine } from '@tsparticles/react';
+import { loadSlim } from '@tsparticles/slim';
 import { PARTICLES_CONFIG } from '../../../config/constants';
 
 const ParticlesBackground = () => {
+    const [ready, setReady] = useState(false);
     const prefersReducedMotion = useMemo(
         () => window.matchMedia('(prefers-reduced-motion: reduce)').matches,
         []
     );
 
-    const particlesInit = useCallback(async (main) => {
-        await loadSlim(main);
-    }, []);
+    useEffect(() => {
+        if (prefersReducedMotion) return;
+        initParticlesEngine(async (engine) => {
+            await loadSlim(engine);
+        }).then(() => setReady(true));
+    }, [prefersReducedMotion]);
 
-    if (prefersReducedMotion) {
+    if (prefersReducedMotion || !ready) {
         return null;
     }
 
     return (
         <Particles
             id="tsparticles"
-            init={particlesInit}
             className="particles"
             options={PARTICLES_CONFIG}
         />

@@ -32,7 +32,7 @@ export const getEmploymentData = (t) => [
     },
     {
         company: "NextLine",
-        logo: "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fnextline.cl%2Flib%2Fimg%2Fnextline-background.jpg&f=1&nofb=1&ipt=a35aad91d56045cf8f6393a385731522f5f5dc0fc4cb8aae7001ce82a920627a",
+        logo: null,
         date: "Oct 2022 – Dec 2022",
         location: t('aboutMe.employment.positions.nextline.location'),
         type: t('aboutMe.employment.positions.nextline.type'),
@@ -149,7 +149,7 @@ export const getCertificationsData = (t) => {
         },
         {
             company: "Duke University",
-            logo: "https://media.licdn.com/dms/image/v2/C4E0BAQE4nsLlSnlh0A/company-logo_100_100/company-logo_100_100/0/1630588381669?e=1758153600&v=beta&t=ddP_af0-4D7BaO-1qiPkGe05lsiut-EVHB8pKpnj8aM",
+            logo: null,
             date: "Apr 2025",
             location: t('aboutMe.certifications.institutions.duke.location'),
             type: t('aboutMe.certifications.institutions.duke.type'),
