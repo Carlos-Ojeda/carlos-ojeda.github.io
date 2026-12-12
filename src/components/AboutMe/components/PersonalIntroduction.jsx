@@ -6,14 +6,6 @@ import { useTranslations } from '../../../hooks/useTranslations';
 const PersonalIntroduction = () => {
     const { t, getGreeting } = useTranslations();
     
-    const messageTime = useMemo(() => 
-        new Date().toLocaleTimeString([], { 
-            hour: '2-digit', 
-            minute: '2-digit' 
-        }), 
-        []
-    );
-    
     const greeting = useMemo(() => getGreeting(), [getGreeting]);
 
     return (
@@ -34,7 +26,7 @@ const PersonalIntroduction = () => {
                 <Collage />
             </div>
             <div className="chat-meta">
-                Carlos • {messageTime}
+                Carlos Ojeda
             </div>
         </ChatBubble>
     );

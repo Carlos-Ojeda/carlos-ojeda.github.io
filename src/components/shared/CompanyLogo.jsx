@@ -32,7 +32,9 @@ const CompanyLogo = ({ src, name, size = 56 }) => {
             style={{
                 width: size,
                 height: size,
-                background: '#f0f0f0',
+                background: showImage ? '#ffffff' : '#f0f0f0',
+                border: '1px solid #f0f0f0',
+                overflow: 'hidden',
                 borderRadius: 8,
                 display: 'flex',
                 alignItems: 'center',
@@ -48,9 +50,8 @@ const CompanyLogo = ({ src, name, size = 56 }) => {
                     alt={name}
                     loading="lazy"
                     decoding="async"
-                    referrerPolicy="no-referrer"
                     onError={() => setFailed(true)}
-                    style={{ width: '100%', height: '100%', objectFit: 'cover', borderRadius: 8 }}
+                    style={{ width: '100%', height: '100%', objectFit: 'contain', padding: 4, boxSizing: 'border-box' }}
                 />
             ) : (
                 <span aria-label={name}>{getInitials(name)}</span>

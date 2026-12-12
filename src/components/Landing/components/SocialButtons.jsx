@@ -1,6 +1,8 @@
 import React, { useCallback } from 'react';
 import { FaEnvelope, FaGithub, FaLinkedin } from 'react-icons/fa';
+import { RiFileDownloadLine } from 'react-icons/ri';
 import { contactConfig } from '../../../config/contact';
+import { useTranslations } from '../../../hooks/useTranslations';
 
 // Social media configuration
 const SOCIAL_LINKS = [
@@ -25,13 +27,23 @@ const SOCIAL_LINKS = [
 ];
 
 const SocialButtons = () => {
+    const { t } = useTranslations();
+    const links = contactConfig.resumeUrl
+        ? [...SOCIAL_LINKS, {
+            icon: RiFileDownloadLine,
+            url: contactConfig.resumeUrl,
+            label: t('landing.resume'),
+            className: 'resume-button'
+        }]
+        : SOCIAL_LINKS;
+
     const handleClick = useCallback((url) => {
         window.open(url, '_blank', 'noopener,noreferrer');
     }, []);
 
     return (
         <div className="social-buttons">
-            {SOCIAL_LINKS.map((social) => {
+            {links.map((social) => {
                 const IconComponent = social.icon;
                 return (
                     <button

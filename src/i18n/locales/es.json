@@ -18,13 +18,14 @@
   "landing": {
     "greeting": "¡Hola!",
     "subtitle": "Soy Carlos Ojeda, Ingeniero de IA y MLOps",
-    "description": "Apasionado por entender el mundo y resolver desafíos complejos a través del poder del Aprendizaje Humano, de Máquinas y Profundo",
+    "description": "Construyo y opero sistemas de machine learning en producción y agentes con LLMs en Azure, GCP y Kubernetes.",
     "salute": {
       "greeting1": "¡Hola!",
       "greeting2": "¡Bienvenide!",
       "greeting3": "¡Saludos!",
       "greeting4": "¡Qué tal!"
-    }
+    },
+    "resume": "CV"
   },
   "aboutMe": {
     "title": "Acerca de Mí",
@@ -235,7 +236,9 @@
       "mobileApps": "Aplicaciones Móviles",
       "gameDevelopment": "Desarrollo de Juegos",
       "iot": "IoT",
-      "machineLearning": "Machine Learning"
+      "machineLearning": "Machine Learning",
+      "aiMlops": "IA y MLOps",
+      "other": "Otros"
     },
     "filterPlaceholder": "Filtrar por categoría",
     "moreSkills": "+{{count}} más",
@@ -245,6 +248,18 @@
       "viewMoreImages": "Ver más imágenes"
     },
     "items": {
+      "emmeAgent": {
+        "title": "Agente de IA en WhatsApp para EMME Studio",
+        "description": "Agente seguro de WhatsApp en Azure que combina lógica de negocio determinista con GPT-5 a través de MCP.",
+        "detailedDescription": "Desarrollé un agente de IA seguro de WhatsApp para EMME Studio en Azure, con n8n y PostgreSQL en contenedores detrás de una VPN. Los procesos de negocio estrictos corren con lógica determinista, mientras que GPT-5 (conectado mediante MCP) maneja conversaciones personalizadas con historial de contexto. Los casos complejos se pasan a una persona (human-in-the-loop).",
+        "category": "IA y MLOps"
+      },
+      "tariffsDaas": {
+        "title": "Tarifas eléctricas como Data-as-a-Service",
+        "description": "Pipeline que extrae y estructura las tarifas eléctricas oficiales de México (CFE, DOF).",
+        "detailedDescription": "Diseñé un pipeline de Data-as-a-Service que combina web scraping con análisis de documentos con IA para extraer las tarifas eléctricas oficiales publicadas por la CFE y el DOF, y estructurarlas para que los clientes las consulten a escala.",
+        "category": "IA y MLOps"
+      },
       "peripheralLoans": {
         "title": "Préstamos de Periféricos",
         "description": "Plataforma que gestiona préstamos de dispositivos dentro de IBM Guadalajara.",
@@ -255,7 +270,7 @@
         "title": "Simulación de Movilidad Urbana",
         "description": "Enfoque para resolver el problema de movilidad urbana de México reduciendo la congestión vehicular.",
         "detailedDescription": "Desarrollé una plataforma de simulación basada en agentes para analizar y reducir la congestión vehicular en ciudades mexicanas. Construí un entorno de visualización en tiempo real en Unity (C#) para mostrar flujos de tráfico y KPIs en vivo. Implementé el motor de simulación en Python con AgentPy para modelar agentes heterogéneos y probar políticas como semáforos adaptativos y carriles dedicados. Desplegué una API Flask en IBM Cloud para orquestar simulaciones, transmitir resultados vía REST/WebSockets, y habilitar la configuración interactiva de escenarios desde la interfaz Unity.",
-        "category": "Machine Learning"
+        "category": "Otros"
       },
       "foodBank": {
         "title": "FoodBank",
@@ -282,7 +297,7 @@
       "lexicalAnalyzer": {
         "title": "Analizador Léxico Paralelo",
         "description": "Máquina de Estados para resaltar palabras reservadas en archivos .txt.",
-        "category": "Machine Learning"
+        "category": "Otros"
       },
       "streamStagePrediction": {
         "title": "Predicción de nivel de río con ML",
@@ -290,7 +305,8 @@
         "detailedDescription": "Colaboré con University of Nebraska – Lincoln para desarrollar modelos de Machine Learning y Deep Learning para predecir el nivel y descarga del río North Platte, State Line Weir usando imágenes diurnas tomadas a intervalos de una hora desde 2012 hasta 2019. Se consideraron, seleccionaron y utilizaron métricas de pérdida para evaluar diferentes modelos entrenados con más de 40,000 imágenes de río y características extraídas en Python (EfficientNetB0, ResNet101, MLP, SVR y RFR).",
         "category": "Machine Learning"
       }
-    }
+    },
+    "imageAlt": "Captura {{index}} de {{title}}"
   },
   "skills": {
     "title": "Habilidades",
@@ -300,7 +316,10 @@
       "frameworks": "Frameworks y Librerías",
       "databases": "Bases de Datos",
       "cloudPlatforms": "Plataformas en la Nube",
-      "tools": "Herramientas y Otros"
+      "tools": "Herramientas y Otros",
+      "aiData": "IA y Ciencia de Datos",
+      "mlopsCloud": "MLOps y Nube",
+      "webTesting": "Web y Pruebas"
     }
   },
   "contact": {

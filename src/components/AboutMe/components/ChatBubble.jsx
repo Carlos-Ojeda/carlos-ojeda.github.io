@@ -18,6 +18,7 @@ const ChatBubble = ({
                         size={avatarSize} 
                         shape="circle" 
                         src={avatarSrc} 
+                        alt="Carlos Ojeda"
                     />
                 ) : (
                     <div className="avatar-placeholder"></div>

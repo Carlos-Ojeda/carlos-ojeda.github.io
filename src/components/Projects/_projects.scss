@@ -55,6 +55,18 @@
         justify-content: center;
         color: var(--text-primary);
         
+        .project-placeholder {
+          width: 100%;
+          height: 100%;
+          border-radius: var(--radius-lg);
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 64px;
+          color: #ffffff;
+          background: linear-gradient(135deg, #0b2a4a 0%, #1890ff 100%);
+        }
+
         .project-main-image {
           border-radius: var(--radius-lg);
           max-height: 170px;
@@ -323,4 +335,7 @@
       }
     }
   }
+}
+.project-modal .modal-links {
+  margin-top: var(--spacing-lg);
 }

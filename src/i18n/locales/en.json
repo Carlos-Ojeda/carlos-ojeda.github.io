@@ -18,13 +18,14 @@
   "landing": {
     "greeting": "Hi There!",
     "subtitle": "I'm Carlos Ojeda, an AI & MLOps Engineer",
-    "description": "Passionate about understanding the world and solving complex challenges through the power of Human, Machine & Deep Learning",
+    "description": "I build and operate production machine learning systems and LLM agents on Azure, GCP and Kubernetes.",
     "salute": {
       "greeting1": "Hi there!",
       "greeting2": "Hello!",
       "greeting3": "Welcome!",
       "greeting4": "Greetings!"
-    }
+    },
+    "resume": "Resume"
   },
   "aboutMe": {
     "title": "About Me",
@@ -235,7 +236,9 @@
       "webDevelopment": "Web Development",
       "mobileApps": "Mobile Apps",
       "gameDevelopment": "Game Development",
-      "iot": "IoT"
+      "iot": "IoT",
+      "aiMlops": "AI & MLOps",
+      "other": "Other"
     },
     "filterPlaceholder": "Filter by category",
     "moreSkills": "+{{count}} more",
@@ -245,6 +248,18 @@
       "viewMoreImages": "View more images"
     },
     "items": {
+      "emmeAgent": {
+        "title": "AI WhatsApp Agent for EMME Studio",
+        "description": "Secure WhatsApp agent on Azure that pairs deterministic business logic with GPT-5 through MCP.",
+        "detailedDescription": "Built a secure AI WhatsApp agent for EMME Studio on Azure, running containerized n8n and PostgreSQL behind a VPN. Strict business processes run on deterministic logic, while GPT-5 (connected through MCP) handles personalized conversations with contextual chat history. Complex edge cases are handed off to a person (human-in-the-loop).",
+        "category": "AI & MLOps"
+      },
+      "tariffsDaas": {
+        "title": "Electricity Tariffs Data-as-a-Service",
+        "description": "Pipeline that extracts and structures Mexico's official electricity tariffs (CFE, DOF).",
+        "detailedDescription": "Designed a Data-as-a-Service pipeline that combines web scraping with AI-driven document parsing to extract the official electricity tariffs published by CFE and the DOF, and structures them for scalable client access.",
+        "category": "AI & MLOps"
+      },
       "peripheralLoans": {
         "title": "Peripheral Loans",
         "description": "Platform that manages device loans within IBM's Guadalajara.",
@@ -255,7 +270,7 @@
         "title": "Urban Mobility Simulation",
         "description": "Approach to solve Mexico's urban mobility problem by reducing vehicular congestion.",
         "detailedDescription": "Developed an agent-based simulation platform to analyze and reduce vehicular congestion in Mexican cities. Built a real-time visualization environment in Unity (C#) to display traffic flows and live KPIs. Implemented the simulation engine in Python with AgentPy to model heterogeneous agents and test policies such as adaptive traffic signals and dedicated lanes. Deployed a Flask API on IBM Cloud to orchestrate simulations, stream results via REST/WebSockets, and enable interactive scenario configuration from the Unity interface.",
-        "category": "Machine Learning"
+        "category": "Other"
       },
       "foodBank": {
         "title": "FoodBank",
@@ -282,7 +297,7 @@
       "lexicalAnalyzer": {
         "title": "Parallel Lexical Analyzer",
         "description": "State Machine to highlight reserved words in .txt files.",
-        "category": "Machine Learning"
+        "category": "Other"
       },
       "streamStagePrediction": {
         "title": "Stream Stage Prediction with ML",
@@ -290,7 +305,8 @@
         "detailedDescription": "Collaborated with University of Nebraska – Lincoln to develop Machine and Deep Learning models for predicting stream stage and discharge from the North Platte River, State Line Weir using daylight images taken at one hour intervals from 2012 to 2019. Loss metrics were considered, selected and used to evaluate different models trained with the 40,000+ river images and features extracted in Python (EfficientNetB0, ResNet101, MLP, SVR and RFR).",
         "category": "Machine Learning"
       }
-    }
+    },
+    "imageAlt": "{{title}} screenshot {{index}}"
   },
   "skills": {
     "title": "Skills",
@@ -300,7 +316,10 @@
       "frameworks": "Frameworks & Libraries",
       "databases": "Databases",
       "cloudPlatforms": "Cloud Platforms",
-      "tools": "Tools & Others"
+      "tools": "Tools & Others",
+      "aiData": "AI & Data Science",
+      "mlopsCloud": "MLOps & Cloud",
+      "webTesting": "Web & Testing"
     }
   },
   "contact": {

@@ -27,6 +27,7 @@ const Header = () => {
                 title={<a href="#landing" className="brand-name">Carlos Ojeda</a>}
                 avatar={{
                     src: 'https://avatars.githubusercontent.com/u/71744365?v=4',
+                    alt: 'Carlos Ojeda',
                     size: DESIGN_SYSTEM.components.header.avatarSize
                 }}
                 extra={[

@@ -9,14 +9,6 @@ const EmploymentSection = () => {
     const { t } = useTranslations();
     const [isCollapsed, setIsCollapsed] = useState(false);
     
-    const messageTime = useMemo(() => 
-        new Date().toLocaleTimeString([], { 
-            hour: '2-digit', 
-            minute: '2-digit' 
-        }), 
-        []
-    );
-    
     const employmentData = useMemo(() => getEmploymentData(t), [t]);
 
     const handleTitleClick = useCallback(() => {
@@ -82,7 +74,7 @@ const EmploymentSection = () => {
                 />
             </div>
             <div className="chat-meta">
-                Carlos • {messageTime}
+                Carlos Ojeda
             </div>
         </ChatBubble>
     );

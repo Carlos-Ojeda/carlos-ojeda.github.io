@@ -27,7 +27,7 @@ export const getEmploymentData = (t) => [
     },
     {
         company: "C3.ai",
-        logo: "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic.stocktitan.net%2Fcompany-logo%2Fai-lg.png&f=1&nofb=1&ipt=17492e811a7608e6601228b826a6b7ff1b80c162df26bdb6794fc7b667d0d670",
+        logo: "/assets/logos/c3ai.png",
         date: "Nov 2024 – May 2025",
         type: t('aboutMe.employment.positions.c3ai.type'),
         positions: [
@@ -39,7 +39,7 @@ export const getEmploymentData = (t) => [
     },
     {
         company: "Tata Consultancy Services",
-        logo: "https://external-content.duckduckgo.com/iu/?u=http%3A%2F%2Frunninglife.com.mx%2Fwp-content%2Fuploads%2F2021%2F07%2F970.jpg&f=1&nofb=1&ipt=ea48bf28a3d0fb89b3d27dc0580023599913707d336b26968b996ea5633733c4",
+        logo: "/assets/logos/tcs.jpg",
         date: "Jan 2023 – Nov 2024",
         location: t('aboutMe.employment.positions.tcs.location'),
         type: t('aboutMe.employment.positions.tcs.type'),
@@ -75,7 +75,7 @@ export const getEducationData = (t) => {
     const educationData = [
         {
             company: "Tec de Monterrey",
-            logo: "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fyt3.ggpht.com%2Fa%2FAGF-l7-ED38XcwKwiqauuL6Ps7nkQyVlDesbohBfGA%3Ds900-c-k-c0xffffffff-no-rj-mo&f=1&nofb=1&ipt=ea972cd53f4cdb7761e810d84e3536fa389c7bf9eb78d722132fef177efc458c",
+            logo: "/assets/logos/tec-de-monterrey.jpg",
             date: "Jan 2024 - Present",
             location: t('aboutMe.education.institutions.tec.location'),
             type: t('aboutMe.education.institutions.tec.type'),
@@ -88,7 +88,7 @@ export const getEducationData = (t) => {
         },
         {
             company: "LearnQuest",
-            logo: "https://d3njjcbhbojbot.cloudfront.net/api/utilities/v1/imageproxy/http://coursera-university-assets.s3.amazonaws.com/91/3ae3bf6d924c9180182672d7302dab/LearnQuest-logo_1200x1200.png?auto=format%2Ccompress&dpr=2&w=80&h=80",
+            logo: "/assets/logos/learnquest.jpg",
             date: "Mar 2025 - Apr 2025",
             location: t('aboutMe.certifications.institutions.learnquest.location'),
             type: t('aboutMe.certifications.institutions.learnquest.type'),
@@ -101,7 +101,7 @@ export const getEducationData = (t) => {
         },
         {
             company: "Tec de Monterrey",
-            logo: "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fyt3.ggpht.com%2Fa%2FAGF-l7-ED38XcwKwiqauuL6Ps7nkQyVlDesbohBfGA%3Ds900-c-k-c0xffffffff-no-rj-mo&f=1&nofb=1&ipt=ea972cd53f4cdb7761e810d84e3536fa389c7bf9eb78d722132fef177efc458c",
+            logo: "/assets/logos/tec-de-monterrey.jpg",
             date: "Aug 2019 - Jun 2023",
             location: t('aboutMe.education.institutions.tec.location'),
             type: t('aboutMe.education.institutions.tec.type'),
@@ -114,7 +114,7 @@ export const getEducationData = (t) => {
         },
         {
             company: "Tec de Monterrey",
-            logo: "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fyt3.ggpht.com%2Fa%2FAGF-l7-ED38XcwKwiqauuL6Ps7nkQyVlDesbohBfGA%3Ds900-c-k-c0xffffffff-no-rj-mo&f=1&nofb=1&ipt=ea972cd53f4cdb7761e810d84e3536fa389c7bf9eb78d722132fef177efc458c",
+            logo: "/assets/logos/tec-de-monterrey.jpg",
             date: "Aug 2022 - Dec 2022",
             location: t('aboutMe.education.institutions.tec.location'),
             type: t('aboutMe.education.institutions.tec.type'),
@@ -162,7 +162,7 @@ export const getCertificationsData = (t) => {
     const certificationsData = [
         {
             company: "Massachusetts Institute of Technology",
-            logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/MIT_logo.svg/1200px-MIT_logo.svg.png",
+            logo: "/assets/logos/mit.png",
             date: "May 2025",
             location: t('aboutMe.certifications.institutions.mit.location'),
             type: t('aboutMe.certifications.institutions.mit.type'),
@@ -188,7 +188,7 @@ export const getCertificationsData = (t) => {
         },
         {
             company: "IBM",
-            logo: "https://images.credly.com/size/400x400/images/854d76bf-4f74-4d51-98a0-d969214bfba7/IBM%2BLogo%2Bfor%2BAcclaim%2BProfile.png",
+            logo: "/assets/logos/ibm.png",
             date: "Mar 2024",
             location: t('aboutMe.certifications.institutions.ibm.location'),
             type: t('aboutMe.certifications.institutions.ibm.type'),
@@ -201,7 +201,7 @@ export const getCertificationsData = (t) => {
         },
         {
             company: "IBM",
-            logo: "https://images.credly.com/size/400x400/images/854d76bf-4f74-4d51-98a0-d969214bfba7/IBM%2BLogo%2Bfor%2BAcclaim%2BProfile.png",
+            logo: "/assets/logos/ibm.png",
             date: "Mar 2024",
             location: t('aboutMe.certifications.institutions.ibm.location'),
             type: t('aboutMe.certifications.institutions.ibm.type'),
@@ -214,7 +214,7 @@ export const getCertificationsData = (t) => {
         },
         {
             company: "CT University AWS Academy",
-            logo: "https://images.credly.com/size/680x680/images/73e4a58b-a8ef-41a3-a7db-9183dd269882/image.png",
+            logo: null,
             date: "Apr 2023",
             location: t('aboutMe.certifications.institutions.aws.location'),
             type: t('aboutMe.certifications.institutions.aws.type'),
@@ -227,8 +227,8 @@ export const getCertificationsData = (t) => {
         },
         {
             company: "SCRUMstudy",
-            logo: "https://www.scrumstudy.com/Scrum-Images/logo-64.png",
-            date: "May 18 2022",
+            logo: "/assets/logos/scrumstudy.png",
+            date: "May 2022",
             location: t('aboutMe.certifications.institutions.scrumstudy.location'),
             type: t('aboutMe.certifications.institutions.scrumstudy.type'),
             positions: [

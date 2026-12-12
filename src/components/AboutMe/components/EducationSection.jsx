@@ -9,14 +9,6 @@ const EducationSection = () => {
     const { t } = useTranslations();
     const [isCollapsed, setIsCollapsed] = useState(true);
     
-    const messageTime = useMemo(() => 
-        new Date().toLocaleTimeString([], { 
-            hour: '2-digit', 
-            minute: '2-digit' 
-        }), 
-        []
-    );
-    
     const educationData = useMemo(() => getEducationData(t), [t]);
     const certificationsData = useMemo(() => getCertificationsData(t), [t]);
 
@@ -78,7 +70,7 @@ const EducationSection = () => {
                 />
             </div>
             <div className="chat-meta">
-                Carlos • {messageTime}
+                Carlos Ojeda
             </div>
         </ChatBubble>
     );

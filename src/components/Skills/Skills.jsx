@@ -4,6 +4,13 @@ import { useTranslations } from '../../hooks/useTranslations';
 import { Section, ContentCard, TagList } from '../shared';
 import { getSkillsData } from './data/skillsData';
 
+const SKILL_GROUPS = [
+    { key: 'languages', titleKey: 'skills.categories.programmingLanguages' },
+    { key: 'aiData', titleKey: 'skills.categories.aiData' },
+    { key: 'mlopsCloud', titleKey: 'skills.categories.mlopsCloud' },
+    { key: 'webTesting', titleKey: 'skills.categories.webTesting' },
+];
+
 const Skills = () => {
     const { t } = useTranslations();
     
@@ -24,33 +31,21 @@ const Skills = () => {
             className="skills-section"
         >
             <Row gutter={[32, 32]} style={{ marginTop: '48px' }}>
-                <Col xs={24} lg={12}>
-                    <ContentCard 
-                        title={t('skills.categories.programmingLanguages')}
-                        className="skills-card"
-                    >
-                        <TagList 
-                            items={skillsData.languages}
-                            className="skills-tags"
-                            sortBy={sortSkills}
-                            showIcon={true}
-                        />
-                    </ContentCard>
-                </Col>
-                
-                <Col xs={24} lg={12}>
-                    <ContentCard 
-                        title={t('skills.categories.frameworks')}
-                        className="skills-card"
-                    >
-                        <TagList 
-                            items={skillsData.technologies}
-                            className="skills-tags"
-                            sortBy={sortSkills}
-                            showIcon={true}
-                        />
-                    </ContentCard>
-                </Col>
+                {SKILL_GROUPS.map(({ key, titleKey }) => (
+                    <Col xs={24} lg={12} key={key}>
+                        <ContentCard 
+                            title={t(titleKey)}
+                            className="skills-card"
+                        >
+                            <TagList 
+                                items={skillsData[key]}
+                                className="skills-tags"
+                                sortBy={sortSkills}
+                                showIcon={true}
+                            />
+                        </ContentCard>
+                    </Col>
+                ))}
             </Row>
         </Section>
     );

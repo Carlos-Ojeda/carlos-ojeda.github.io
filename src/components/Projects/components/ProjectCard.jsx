@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { Card, Image, Typography, Tag, Modal } from 'antd';
+import { Card, Image, Typography, Tag, Modal, Button, Space } from 'antd';
+import { RiExternalLinkLine, RiGithubFill } from 'react-icons/ri';
 import { useTranslations } from '../../../hooks/useTranslations';
 
 const { Title, Text, Paragraph } = Typography;
@@ -18,7 +19,9 @@ const ProjectCard = React.memo(({
     image3Fallback, 
     alt3, 
     tags, 
-    category 
+    category,
+    coverIcon,
+    links = []
 }) => {
     const { t } = useTranslations();
     const [modalVisible, setModalVisible] = useState(false);
@@ -56,6 +59,11 @@ const ProjectCard = React.memo(({
     };
 
     const previewSkills = extractSkillsFromTags(tags);
+    const images = [
+        { src: image1, alt: alt1 || t('projects.imageAlt', { title, index: 1 }) },
+        { src: image2, alt: alt2 || t('projects.imageAlt', { title, index: 2 }) },
+        { src: image3, alt: alt3 || t('projects.imageAlt', { title, index: 3 }) },
+    ].filter((img) => img.src);
 
     return (
         <>
@@ -70,11 +78,19 @@ const ProjectCard = React.memo(({
                 cover={
                     <div className="project-cover">
                         <div className="image-preview-container">
-                            <img
-                                className="project-main-image"
-                                alt={alt1}
-                                src={image1}
-                            />
+                            {images.length > 0 ? (
+                                <img
+                                    className="project-main-image"
+                                    alt={images[0].alt}
+                                    src={images[0].src}
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            ) : (
+                                <div className="project-placeholder" aria-hidden="true">
+                                    {coverIcon}
+                                </div>
+                            )}
                         </div>
                         
                         <div className="project-category">
@@ -117,30 +133,25 @@ const ProjectCard = React.memo(({
                 className="project-modal"
             >
                 <div className="modal-content">
-                    <div className="modal-images">
-                        <Image.PreviewGroup>
-                            <Image
-                                className="modal-main-image"
-                                alt={alt1}
-                                src={image1}
-                                preview={{
-                                    mask: <div className="image-preview-mask">
-                                        <Text className="preview-text">{t('projects.modal.viewMoreImages')}</Text>
-                                    </div>
-                                }}
-                            />
-                            <Image
-                                className="modal-hidden-image"
-                                alt={alt2}
-                                src={image2}
-                            />
-                            <Image
-                                className="modal-hidden-image"
-                                alt={alt3}
-                                src={image3}
-                            />
-                        </Image.PreviewGroup>
-                    </div>
+                    {images.length > 0 && (
+                        <div className="modal-images">
+                            <Image.PreviewGroup>
+                                {images.map((img, index) => (
+                                    <Image
+                                        key={img.src}
+                                        className={index === 0 ? 'modal-main-image' : 'modal-hidden-image'}
+                                        alt={img.alt}
+                                        src={img.src}
+                                        preview={index === 0 ? {
+                                            mask: <div className="image-preview-mask">
+                                                <Text className="preview-text">{t('projects.modal.viewMoreImages')}</Text>
+                                            </div>
+                                        } : undefined}
+                                    />
+                                ))}
+                            </Image.PreviewGroup>
+                        </div>
+                    )}
                     
                     <div className="modal-description">
                         <Title level={4}>{t('projects.modal.projectDescription')}</Title>
@@ -155,6 +166,24 @@ const ProjectCard = React.memo(({
                             {tags}
                         </div>
                     </div>
+
+                    {links.length > 0 && (
+                        <div className="modal-links">
+                            <Space wrap>
+                                {links.map((link) => (
+                                    <Button
+                                        key={link.url}
+                                        href={link.url}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        icon={link.type === 'github' ? <RiGithubFill /> : <RiExternalLinkLine />}
+                                    >
+                                        {link.label}
+                                    </Button>
+                                ))}
+                            </Space>
+                        </div>
+                    )}
                 </div>
             </Modal>
         </>
