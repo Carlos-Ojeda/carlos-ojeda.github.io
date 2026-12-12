@@ -36,7 +36,7 @@
     "@ant-design/icons": "^6.0.0",
     "@emailjs/browser": "^4.4.1",
     "@tsparticles/engine": "^3.9.1",
-    "@tsparticles/react": "^3.0.0",
+    "@tsparticles/react": "^4.6.0",
     "@tsparticles/slim": "^3.9.1",
     "antd": "^4.21.4",
     "i18next": "^27.2.12",
