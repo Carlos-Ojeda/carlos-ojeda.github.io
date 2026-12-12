@@ -5,9 +5,12 @@ import { useTranslations } from '../../../hooks/useTranslations';
 import { getEducationData, getCertificationsData } from '../../../data/employmentData';
 import { DESIGN_SYSTEM } from '../../../config/designSystem';
 
+// Time the education carousels stay still once they are on screen.
+const EDUCATION_CAROUSEL_DELAY = 3000;
+
 const EducationSection = () => {
     const { t } = useTranslations();
-    const [isCollapsed, setIsCollapsed] = useState(true);
+    const [isCollapsed, setIsCollapsed] = useState(false);
     
     const educationData = useMemo(() => getEducationData(t), [t]);
     const certificationsData = useMemo(() => getCertificationsData(t), [t]);
@@ -60,6 +63,7 @@ const EducationSection = () => {
                     data={educationData}
                     renderItem={renderEducationSlide}
                     className="employment-carousel"
+                    startDelay={EDUCATION_CAROUSEL_DELAY}
                 />
                 
                 {/* Second Certifications Carousel */}
@@ -67,6 +71,7 @@ const EducationSection = () => {
                     data={certificationsData}
                     renderItem={renderEducationSlide}
                     className="employment-carousel"
+                    startDelay={EDUCATION_CAROUSEL_DELAY}
                 />
             </div>
             <div className="chat-meta">

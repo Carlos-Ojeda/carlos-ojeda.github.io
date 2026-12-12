@@ -12,7 +12,7 @@ export const useTranslations = () => {
   };
 
   const getCurrentLanguage = () => {
-    return i18n.language || 'en';
+    return i18n.resolvedLanguage || 'en';
   };
 
   const getGreeting = () => {
@@ -37,7 +37,7 @@ export const useTranslations = () => {
     changeLanguage,
     getCurrentLanguage,
     getGreeting,
-    currentLanguage: i18n.language || 'en',
+    currentLanguage: i18n.resolvedLanguage || 'en',
     isLanguageReady: i18n.isInitialized || false
   };
 };
