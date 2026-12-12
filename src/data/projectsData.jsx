@@ -10,7 +10,6 @@ import { TbBrandKotlin } from "react-icons/tb";
 import { RiDatabase2Fill } from "react-icons/ri";
 import { CgFigma } from "react-icons/cg";
 import { GrMysql } from "react-icons/gr";
-// import { ReactComponent as LoCarbon } from '../components/Skills/carbon.svg';
 
 export const getProjectsData = (t) => [
     {
@@ -50,7 +49,7 @@ export const getProjectsData = (t) => [
                 <Tag icon={<SiPostgresql className='anticon' />} color="gold">PostgreSQL</Tag>
                 <Tag icon={<RiDatabase2Fill className='anticon' />} color="lime">SQL</Tag>
                 <Tag icon={<SiCloudfoundry className='anticon' />} color="green">IBM Cloud Foundry</Tag>
-                                    <Tag color="cyan">Carbon Design System</Tag>
+                <Tag color="cyan">Carbon Design System</Tag>
                 <Tag icon={<SiGithubactions className='anticon' />} color="blue">Github Actions</Tag>
                 <Tag icon={<SiDocker className='anticon' />} color="geekblue">Docker</Tag>
                 <Tag icon={<SiPostman className='anticon' />} color="purple">Postman</Tag>

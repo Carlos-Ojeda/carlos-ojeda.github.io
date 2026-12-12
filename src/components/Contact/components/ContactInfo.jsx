@@ -7,14 +7,16 @@ import {
 } from '@ant-design/icons';
 import { contactConfig } from '../../../config/contact';
 import { ContentCard } from '../../shared';
+import { useTranslations } from '../../../hooks/useTranslations';
 
 const { Text } = Typography;
 
 const ContactInfo = () => {
+    const { t } = useTranslations();
     const contactInfo = [
         {
             icon: <MailOutlined />,
-            title: "Email",
+            title: t('contact.info.email'),
             value: contactConfig.email,
             link: `mailto:${contactConfig.email}`,
             color: "#1890ff"
@@ -46,8 +48,8 @@ const ContactInfo = () => {
 
     return (
         <ContentCard
-            title="Contact Information"
-            subtitle="Get in touch with me through any of these channels"
+            title={t('contact.info.title')}
+            subtitle={t('contact.info.description')}
             className="contact-info-card"
         >
             <div className="contact-info-content">

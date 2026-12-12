@@ -12,6 +12,6 @@ export const contactConfig = {
     githubRepo: 'https://github.com/Carlos-Ojeda/carlos-ojeda.github.io'
   },
   links: {
-    license: 'https://github.com/Carlos-Ojeda/carlos-ojeda.github.io/blob/main/portfolio/LICENSE'
+    license: 'https://github.com/Carlos-Ojeda/carlos-ojeda.github.io/blob/main/LICENSE'
   }
 };
