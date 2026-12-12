@@ -6,21 +6,22 @@
     <meta name="theme-color" content="#1890ff" />
 
     <!-- Primary Meta Tags -->
-    <title>Carlos Ojeda - AI & MLOps Engineer</title>
-    <meta name="title" content="Carlos Ojeda - AI & MLOps Engineer" />
-    <meta name="description" content="AI & MLOps Engineer building and operating production machine learning systems on Azure, GCP and Kubernetes, plus LLM agents. View my projects and experience." />
+    <title>Carlos Ojeda | AI & MLOps Engineer</title>
+    <meta name="title" content="Carlos Ojeda | AI & MLOps Engineer" />
+    <meta name="description" content="Carlos Ojeda, AI & MLOps Engineer building and operating production machine learning systems on Azure, GCP and Kubernetes, plus LLM agents. View my projects and experience." />
     <meta name="keywords" content="mlops engineer, ai engineer, machine learning engineer, machine learning, mlops, kubernetes, llm, carlos ojeda, artificial intelligence, data science, react, python, tensorflow, full-stack developer, software engineer, web development, cloud computing, azure, gcp" />
     <meta name="author" content="Carlos Ojeda" />
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
     
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://carlos-ojeda.github.io/" />
-    <meta property="og:title" content="Carlos Ojeda - AI & MLOps Engineer" />
+    <meta property="og:title" content="Carlos Ojeda | AI & MLOps Engineer" />
     <meta property="og:description" content="AI & MLOps Engineer building and operating production machine learning systems on Azure, GCP and Kubernetes, plus LLM agents." />
     <meta property="og:image" content="https://carlos-ojeda.github.io/logo512.png" />
     <meta property="og:site_name" content="Carlos Ojeda Portfolio" />
     <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="es_MX" />
     <meta property="og:image:width" content="512" />
     <meta property="og:image:height" content="512" />
 
@@ -60,34 +61,66 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Carlos Ojeda",
-      "jobTitle": "AI & MLOps Engineer",
-      "description": "AI & MLOps Engineer building production machine learning systems",
-      "url": "https://carlos-ojeda.github.io",
-      "image": "https://avatars.githubusercontent.com/u/71744365?v=4",
-      "sameAs": [
-        "https://github.com/Carlos-Ojeda",
-        "https://www.linkedin.com/in/carlos-ojd/"
-      ],
-      "knowsAbout": [
-        "MLOps",
-        "Machine Learning",
-        "Artificial Intelligence",
-        "Kubernetes",
-        "LLM Agents",
-        "Data Science",
-        "React",
-        "Python",
-        "TensorFlow",
-        "Web Development"
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://carlos-ojeda.github.io/#website",
+          "url": "https://carlos-ojeda.github.io/",
+          "name": "Carlos Ojeda",
+          "inLanguage": ["en", "es"]
+        },
+        {
+          "@type": "ProfilePage",
+          "@id": "https://carlos-ojeda.github.io/#profilepage",
+          "url": "https://carlos-ojeda.github.io/",
+          "name": "Carlos Ojeda | AI & MLOps Engineer",
+          "isPartOf": { "@id": "https://carlos-ojeda.github.io/#website" },
+          "mainEntity": { "@id": "https://carlos-ojeda.github.io/#person" }
+        },
+        {
+          "@type": "Person",
+          "@id": "https://carlos-ojeda.github.io/#person",
+          "name": "Carlos Ojeda",
+          "jobTitle": "AI & MLOps Engineer",
+          "description": "AI & MLOps Engineer building production machine learning systems",
+          "url": "https://carlos-ojeda.github.io/",
+          "image": "https://avatars.githubusercontent.com/u/71744365?v=4",
+          "alumniOf": { "@type": "CollegeOrUniversity", "name": "Tecnológico de Monterrey" },
+          "sameAs": [
+            "https://github.com/Carlos-Ojeda",
+            "https://www.linkedin.com/in/carlos-ojd/",
+            "https://x.com/CarlosOGD"
+          ],
+          "knowsAbout": [
+            "MLOps",
+            "Machine Learning",
+            "Artificial Intelligence",
+            "Kubernetes",
+            "LLM Agents",
+            "Data Science",
+            "React",
+            "Python",
+            "TensorFlow",
+            "Web Development"
+          ]
+        }
       ]
     }
     </script>
   </head>
   <body>
     <noscript>You need to enable JavaScript to run this app.</noscript>
-    <div id="root"></div>
+    <div id="root">
+      <main style="max-width:640px;margin:15vh auto;padding:0 24px;font-family:system-ui,sans-serif;text-align:center;color:#595959">
+        <h1>Carlos Ojeda</h1>
+        <p>AI &amp; MLOps Engineer building and operating production machine learning systems on Azure, GCP and Kubernetes, plus LLM agents.</p>
+        <p>
+          <a href="https://github.com/Carlos-Ojeda">GitHub</a> ·
+          <a href="https://www.linkedin.com/in/carlos-ojd/">LinkedIn</a> ·
+          <a href="https://x.com/CarlosOGD">X</a>
+        </p>
+      </main>
+    </div>
     <script type="module" src="/src/index.jsx"></script>
   </body>
 </html>

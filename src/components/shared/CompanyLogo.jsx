@@ -1,12 +1,24 @@
 import React, { useState } from 'react';
 
-const getInitials = (name = '') =>
-    name
+// Connector words that are skipped when building initials
+// ("Massachusetts Institute of Technology" -> "MIT", "Tec de Monterrey" -> "TM").
+const STOP_WORDS = new Set(['of', 'de', 'del', 'la', 'el', 'the', 'and', 'y', 'for', 'at']);
+
+const getInitials = (name = '') => {
+    const words = name
         .split(/\s+/)
-        .filter((word) => /^[A-Za-z0-9]/.test(word))
-        .slice(0, 2)
+        .filter((word) => /^[A-Za-z0-9]/.test(word) && !STOP_WORDS.has(word.toLowerCase()));
+
+    // A single word that is already an acronym (IBM, LTM) is shown as is.
+    if (words.length === 1 && /^[A-Z0-9.]{2,4}$/.test(words[0])) {
+        return words[0].replace(/\./g, '');
+    }
+
+    return words
+        .slice(0, 3)
         .map((word) => word[0].toUpperCase())
         .join('');
+};
 
 // Shows the organization logo and falls back to its initials when the image
 // is missing or fails to load (external logo URLs tend to expire).

@@ -70,14 +70,15 @@ function SaluteAnimation() {
     }, [currentMessageIndex, sleep, greetings]);
 
     return (
-        <h1 
+        <div
             className="salute-title"
+            aria-hidden="true"
             style={{
                 marginBottom: '60px'
             }}
         >
             {currentText}<span className="flickering-cursor">|</span>
-        </h1>
+        </div>
     );
 }
 

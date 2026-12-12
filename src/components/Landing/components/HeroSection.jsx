@@ -11,7 +11,7 @@ const HeroSection = () => {
     return (
         <div className="hero-section">
             <SaluteAnimation word={t('landing.greeting')}/>
-            <h2 
+            <h1
                 className="subtitle"
                 style={{
                     fontSize: DESIGN_SYSTEM.typography.fontSize.xl,
@@ -24,7 +24,7 @@ const HeroSection = () => {
                 }}
             >
                 {t('landing.subtitle')}
-            </h2>
+            </h1>
             <p 
                 className="description"
                 style={{
