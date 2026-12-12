@@ -17,7 +17,7 @@
   },
   "landing": {
     "greeting": "Hi There!",
-    "subtitle": "I'm Carlos Ojeda, a Machine Learning Engineer",
+    "subtitle": "I'm Carlos Ojeda, an AI & MLOps Engineer",
     "description": "Passionate about understanding the world and solving complex challenges through the power of Human, Machine & Deep Learning",
     "salute": {
       "greeting1": "Hi there!",
@@ -40,6 +40,36 @@
       "title": "Turning ideas into impact 💼",
       "description": "I've contributed to large-scale technology projects, building AI-powered and web solutions that deliver measurable results and lasting value.",
       "positions": {
+        "ltm": {
+          "company": "LTM",
+          "date": "Mar 2026 – Present",
+          "location": "Mexico",
+          "type": "Full-time",
+          "positions": [
+            {
+              "title": "Specialist - Data Sciences",
+              "description": [
+                "MLOps Engineer on The Home Depot's Enterprise Data Warehouse (EDW) Machine Learning team, supporting the day-to-day MLOps lifecycle of the team's ML models.",
+                "Working on Order Intelligence, The Home Depot's AI system that assigns a risk score to each delivery order based on millions of past deliveries, helping make same-day and next-day delivery faster and more reliable."
+              ]
+            }
+          ]
+        },
+        "freelance": {
+          "company": "Freelance",
+          "date": "Jun 2025 – Mar 2026",
+          "location": "Remote, Mexico",
+          "type": "Freelance",
+          "positions": [
+            {
+              "title": "AI & MLOps Engineer",
+              "description": [
+                "Developed a secure AI WhatsApp agent for EMME Studio on Azure (containerized n8n, PostgreSQL, VPN), combining deterministic logic for strict business processes with GPT-5 via MCP, contextual chat history and human-in-the-loop handoffs for edge cases.",
+                "Architected a Data-as-a-Service pipeline using web scraping and AI-driven document parsing to extract and structure official Mexican electricity tariffs (CFE, DOF) for scalable client access."
+              ]
+            }
+          ]
+        },
         "c3ai": {
           "company": "C3.ai",
           "date": "Nov 2024 – May 2025",
@@ -48,8 +78,8 @@
             {
               "title": "Software Engineer",
               "description": [
-                "Increased backend test coverage from ~60% to ~80%, launched PSR test workflows, authored onboarding documentation, and created pytest suites for new ML explainability features.",
-                "Reduced page load times by ~35% through bundle profiling, code splitting, and close coordination with cross-functional teams (Data Science, UI, Infrastructure)."
+                "Enabled $9M+ in projected savings for an ammonia refrigeration customer by shipping new ML explainability features in the Process Optimization application; led the pytest suite, raised backend coverage from ~60% to ~80% and drove automated PSR workflows with Product Managers.",
+                "Reduced page load times by ~35% on Reliability, C3.ai's largest application, through bundle profiling, code splitting and close cross-team coordination."
               ]
             }
           ]
@@ -64,7 +94,8 @@
               "title": "Machine Learning Associate",
               "date": "Nov 2023 – Nov 2024",
               "description": [
-                "Developed and deployed classification and prediction services on GCP and Azure ML using TensorFlow Serving and LIME for model interpretability."
+                "Managed and scaled MLOps infrastructure across Azure and Google Cloud, deploying high-availability inference services for classification models with Python, Docker and Kubernetes (AKS/GKE).",
+                "Cut the time to move ML models from prototype to production by 80% with GitHub Actions CI/CD, and integrated LIME for transparent, explainable model decisions."
               ]
             },
             {

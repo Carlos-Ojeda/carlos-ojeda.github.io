@@ -3,7 +3,7 @@ import { DESIGN_SYSTEM } from './designSystem';
 // App Configuration
 export const APP_CONFIG = {
   name: 'Carlos Ojeda',
-  title: 'Machine Learning Engineer',
+  title: 'AI & MLOps Engineer',
   avatar: 'https://avatars.githubusercontent.com/u/71744365?v=4',
   homepage: 'https://carlos-ojeda.github.io'
 };

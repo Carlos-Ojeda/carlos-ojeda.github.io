@@ -17,7 +17,7 @@
   },
   "landing": {
     "greeting": "¡Hola!",
-    "subtitle": "Soy Carlos Ojeda, un Ingeniero de Machine Learning",
+    "subtitle": "Soy Carlos Ojeda, Ingeniero de IA y MLOps",
     "description": "Apasionado por entender el mundo y resolver desafíos complejos a través del poder del Aprendizaje Humano, de Máquinas y Profundo",
     "salute": {
       "greeting1": "¡Hola!",
@@ -40,6 +40,36 @@
       "title": "Convirtiendo ideas en impacto 💼",
       "description": "He contribuido a proyectos tecnológicos a gran escala, construyendo soluciones web y con IA que entregan resultados medibles y valor duradero.",
       "positions": {
+        "ltm": {
+          "company": "LTM",
+          "date": "Mar 2026 – Presente",
+          "location": "México",
+          "type": "Tiempo completo",
+          "positions": [
+            {
+              "title": "Especialista - Ciencia de Datos",
+              "description": [
+                "Ingeniero de MLOps en el equipo de Machine Learning del Enterprise Data Warehouse (EDW) de The Home Depot, dando soporte diario al ciclo de vida MLOps de los modelos del equipo.",
+                "Trabajo en Order Intelligence, el sistema de IA de The Home Depot que asigna una puntuación de riesgo a cada pedido de entrega a partir de millones de entregas pasadas, para que las entregas el mismo día y al día siguiente sean más rápidas y confiables."
+              ]
+            }
+          ]
+        },
+        "freelance": {
+          "company": "Freelance",
+          "date": "Jun 2025 – Mar 2026",
+          "location": "Remoto, México",
+          "type": "Freelance",
+          "positions": [
+            {
+              "title": "Ingeniero de IA y MLOps",
+              "description": [
+                "Desarrollé un agente de IA seguro para WhatsApp para EMME Studio en Azure (n8n en contenedores, PostgreSQL, VPN), combinando lógica determinista para procesos de negocio estrictos con GPT-5 vía MCP, historial de conversación con contexto y traspaso a humanos (human-in-the-loop) en casos complejos.",
+                "Diseñé un pipeline de Data-as-a-Service con web scraping y extracción de documentos con IA para estructurar las tarifas eléctricas oficiales de México (CFE, DOF) y ofrecerlas a clientes de forma escalable."
+              ]
+            }
+          ]
+        },
         "c3ai": {
           "company": "C3.ai",
           "date": "Nov 2024 – May 2025",
@@ -48,8 +78,8 @@
             {
               "title": "Ingeniero de Software",
               "description": [
-                "Aumenté la cobertura de pruebas del backend de ~60% a ~80%, lancé flujos de trabajo de pruebas PSR, redacté documentación de incorporación y creé suites de pytest para nuevas características de explicabilidad de ML.",
-                "Reduje los tiempos de carga de página en ~35% a través de perfilado de bundle, división de código y coordinación cercana con equipos multifuncionales (Ciencia de Datos, UI, Infraestructura)."
+                "Habilité más de $9M en ahorros proyectados para un cliente de refrigeración con amoníaco al liberar nuevas funciones de explicabilidad de ML en la aplicación Process Optimization; lideré la suite de pytest, subí la cobertura del backend de ~60% a ~80% y dirigí flujos automatizados de PSR con Product Managers.",
+                "Reduje ~35% los tiempos de carga de Reliability, la aplicación más grande de C3.ai, mediante perfilado de bundles, división de código y coordinación entre equipos."
               ]
             }
           ]
@@ -64,7 +94,8 @@
               "title": "Asociado de Machine Learning",
               "date": "Nov 2023 – Nov 2024",
               "description": [
-                "Desarrollé e implementé servicios de clasificación y predicción en GCP y Azure ML usando TensorFlow Serving y LIME para interpretabilidad del modelo."
+                "Administré y escalé infraestructura de MLOps en Azure y Google Cloud, desplegando servicios de inferencia de alta disponibilidad para modelos de clasificación con Python, Docker y Kubernetes (AKS/GKE).",
+                "Reduje 80% el tiempo para llevar modelos de ML de prototipo a producción con CI/CD en GitHub Actions, e integré LIME para que las decisiones del modelo fueran explicables."
               ]
             },
             {

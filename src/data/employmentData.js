@@ -1,5 +1,31 @@
 export const getEmploymentData = (t) => [
     {
+        company: "LTM",
+        logo: null,
+        date: "Mar 2026 – Present",
+        location: t('aboutMe.employment.positions.ltm.location'),
+        type: t('aboutMe.employment.positions.ltm.type'),
+        positions: [
+            {
+                title: t('aboutMe.employment.positions.ltm.positions.0.title'),
+                description: t('aboutMe.employment.positions.ltm.positions.0.description', { returnObjects: true })
+            }
+        ]
+    },
+    {
+        company: "Freelance",
+        logo: null,
+        date: "Jun 2025 – Mar 2026",
+        location: t('aboutMe.employment.positions.freelance.location'),
+        type: t('aboutMe.employment.positions.freelance.type'),
+        positions: [
+            {
+                title: t('aboutMe.employment.positions.freelance.positions.0.title'),
+                description: t('aboutMe.employment.positions.freelance.positions.0.description', { returnObjects: true })
+            }
+        ]
+    },
+    {
         company: "C3.ai",
         logo: "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fstatic.stocktitan.net%2Fcompany-logo%2Fai-lg.png&f=1&nofb=1&ipt=17492e811a7608e6601228b826a6b7ff1b80c162df26bdb6794fc7b667d0d670",
         date: "Nov 2024 – May 2025",
