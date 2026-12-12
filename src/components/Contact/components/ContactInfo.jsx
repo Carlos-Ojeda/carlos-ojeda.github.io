@@ -36,9 +36,12 @@ const ContactInfo = () => {
     ];
 
     const handleContactClick = (contact) => {
-        if (contact.link && contact.link !== '#') {
-            window.open(contact.link, '_blank');
+        if (!contact.link || contact.link === '#') return;
+        if (contact.link.startsWith('mailto:')) {
+            window.location.href = contact.link;
+            return;
         }
+        window.open(contact.link, '_blank', 'noopener,noreferrer');
     };
 
     return (
